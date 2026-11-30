@@ -3,22 +3,31 @@ Names: Taufeeq Patel, Christian Pimentel, Uzair Azizuddin, Firas Al Halaq
 
 ## Main Findings (Narrative Analysis)
 
-- In the 7,169 fights with reach data, the winner’s mean reach advantage was +0.55 cm (95% CI [0.34, 0.76]), but the median was 0 cm and the effect is negligible (Cohen's d = 0.06). A few rows have implausible values (a recorded reach of 0 cm, or a `reach_dif` that does not match the two fighters' reaches), so this estimate is unreliable until the reach data are checked. 
+- In the 7,169 fights with reach data, the winner’s mean reach advantage was +0.55 cm (95% CI [0.34, 0.76]), but the median was 0 cm and the effect is negligible (Cohen's d = 0.06). A few rows have implausible values (a recorded reach of 0 cm, or a `reach_dif` that does not match the two fighters' reaches), so this estimate is unreliable until the reach data are checked.
 
-- In the 6,282 fights with pre-fight striking-accuracy data, winners had a mean accuracy advantage of 1.79% (95% CI [1.46, 2.12]), which means there's a small positive relation which varies by weight class.
+- In the 6,282 fights with pre-fight striking-accuracy data, winners had a mean accuracy advantage of +1.79 percentage points (95% CI [1.46, 2.12]), which means there's a small positive relation which varies by weight class. In the 6,216 fights with pre-fight takedown-accuracy data, winners had a mean accuracy advantage of +3.07 percentage points (95% CI [2.30, 3.84]), also showing a small positive relation that varies by weight class.
 
-- ### Finding one Analysis
+- In the full history of UFC events (1993–2026), the proportion of fights ending in a decision rose from near 0% to approximately 50%, marking a fundamental shift in how fights are decided.
 
-The within-fight reach comparison estimated a mean winner-minus-opponent difference of −0.55 cm (n = 7,169; 95% CI [−0.76, −0.34]; *t* = −5.16, *p* = 2.5 × 10⁻⁷), while the median difference was 0 cm. The estimated average is small, and the median indicates that a typical fight had no reach difference favoring the winner. However, the largest-difference check found implausible values of −187.96 cm and −160.02 cm, which suggest a data or unit problem that could affect the mean, confidence interval, and test; verify and correct these records, then rerun the analysis before treating the estimate as reliable. The weight-class check also showed the average difference varied in direction: it was −2.01 cm in Heavyweight but +0.58 cm in Women’s Strawweight, so the overall average does not describe every division. These comparisons do not adjust for other factors such as fighter experience, and the test does not account for fighters appearing in multiple bouts.
+### Finding One Analysis
+
+The within-fight reach comparison estimated a mean winner-minus-opponent difference of +0.55 cm (n = 7,169; 95% CI [0.34, 0.76]; t = 5.16, p = 2.5 × 10⁻⁷), while the median difference was 0 cm. The estimated average is small, and the median indicates that a typical fight had no reach difference favoring the winner. However, the largest-difference check found implausible values of 187.96 cm and 160.02 cm, which suggest a data or unit problem that could affect the mean, confidence interval, and test; verify and correct these records, then rerun the analysis before treating the estimate as reliable. The weight-class check also showed the average difference varied in direction: it was +2.01 cm in Heavyweight but −0.58 cm in Women's Strawweight, so the overall average does not describe every division. These comparisons do not adjust for other factors such as fighter experience, and the test does not account for fighters appearing in multiple bouts.
 
 ![Winners had no meaningful reach advantage, but extreme reach values need verification](figures/reach-advantage-by-winner.png)
+
+### Finding Two Analysis
+
+The within-fight comparison of pre-fight significant-strike accuracy found a mean winner-minus-opponent advantage of +1.79 percentage points (n = 6,282; 95% CI [1.46, 2.12]; t = 10.55, p = 8.65 × 10⁻²⁶), with a median advantage of 2 percentage points. The within-fight comparison of pre-fight takedown accuracy found a mean winner-minus-opponent advantage of +3.07 percentage points (n = 6,216; 95% CI [2.30, 3.84]; t = 7.81, p = 6.64 × 10⁻¹⁵), with a median advantage of 1 percentage point. Both show a small positive average association between entering a fight with higher accuracy in that domain and winning, but the effect sizes are modest (Cohen's d = 0.133 for striking accuracy, d = 0.099 for takedown accuracy). 
+Neither metric alone is strong evidence that higher accuracy causes a win or is a reliable standalone predictor. The associations are not uniform across weight classes. Striking-accuracy advantage was approximately −0.03 percentage points in Light Heavyweight but +2.90 points in Bantamweight. Takedown-accuracy advantage ranged from +1.14 percentage points in Women's Flyweight to +8.87 points in Catch Weight. These differences may reflect variations in opponent quality, fighting style matchups, or other characteristics not controlled for in this analysis. The confidence intervals and statistical tests treat fights as independent, although some fighters appear in multiple bouts, which may understate uncertainty.
+
 ![Winners entered fights with slightly higher striking accuracy](figures/str_acc-advantage-by-winner.png)
+![Winners entered fights with slightly higher takedown accuracy](figures/td_acc-advantage-by-winner.png)
 
+### Finding Three Analysis
 
-### Finding two Analysis
+The proportion of fights ending in a decision has risen dramatically from near 0% in 1993 to approximately 50% by 2026. This trend is visible across the three developmental eras of the sport: the Early Era (1993–2000), the Expansion Era (2000–2010), and the Modern Era (2010–2026). The increase was steepest during the Expansion Era, after which the decision rate plateaued in the Modern Era. This shift suggests a fundamental evolution in UFC fighting styles or strategies over time — early fights were far more likely to end in knockouts or submissions, while modern fights are far more likely to go the distance.
 
-The within-fight comparison of pre-fight significant-strike accuracy found a mean winner-minus-opponent advantage of 1.79 percentage points (n = 6,282; 95% CI [1.46, 2.12]; *t* = 10.55, *p* = 8.65 × 10⁻²⁶), with a median advantage of 2 percentage points. This is evidence of a small positive average association, not evidence that higher accuracy causes a win or is a strong standalone predictor. The weight-class check suggests the association is not uniform: the mean was approximately −0.03 percentage points in Light Heavyweight and +2.90 points in Bantamweight. Differences in opponent quality, experience, or other matchup characteristics could also contribute, and this analysis does not control for them. The confidence interval and test treat fights as independent, although some fighters appear in multiple bouts, which may understate uncertainty.
-
+![Evolution of Fight Outcomes Over Time](figures/era-outcomes.png)
 
 ## Research Questions
 The project will investigate UFC fight outcomes and the factors associated with winning.
