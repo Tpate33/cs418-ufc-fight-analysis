@@ -8,6 +8,7 @@ One of the biggest changes we observed was how fights ended. In 1993, almost no 
 
 We also compared the accuracy of fighters before their matches. Across 6,282 fights, winners had a striking accuracy advantage of 1.79 percentage points on average. Across 6,216 fights, winners had a takedown accuracy advantage of 3.07 percentage points. Although the average advantage was greater for takedowns, both differences were relatively small. These results did not establish that grapplers were more successful than strikers.
 
+![Winners entered fights with slightly higher striking accuracy](figures/str_acc-advantage-by-winner.png)
 ![Takedown accuracy differences between winners and losers](figures/td_acc-advantage-by-winner.png)
 
 Reach was another factor we examined. Across 7,169 fights, winners had an average reach advantage of only 0.55 centimeters, while the median difference was zero. This suggested that having a longer reach alone was not a reliable way to distinguish winners from losers.
